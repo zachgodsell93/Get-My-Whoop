@@ -1,3 +1,14 @@
+# Project-specific
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+whoop_data.db
+
+# Export directories
+exports/
+data_exports/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -200,6 +211,7 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+.claude/
 
 # Marimo
 marimo/_static/

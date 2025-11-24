@@ -1,0 +1,19 @@
+# Core dependencies
+sqlalchemy>=2.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Security
+cryptography>=41.0.0
+
+# Data export and validation
+pandas>=2.0.0
+openpyxl>=3.1.0  # For Excel export
+
+# Optional: For better date/time handling
+python-dateutil>=2.8.0
+
+# Development (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# mypy>=1.5.0
