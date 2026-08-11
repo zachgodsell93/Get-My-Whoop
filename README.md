@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # 📊 Get My Whoop Data
@@ -205,6 +207,8 @@ crontab -e
 # Add this line (runs every Sunday at midnight)
 0 0 * * 0 cd /path/to/Get-My-Whoop && /path/to/venv/bin/python scripts/weekly_sync.py
 ```
+
+> **💡 Tip:** Cron jobs run in a minimal shell environment. Replace `/path/to/...` with your actual repository and virtual environment paths.
 
 ### Manual Data Export
 
